@@ -1,0 +1,11 @@
+--- a/widgets/button.svg
++++ b/widgets/button.svg
+@@ -824,7 +824,7 @@
+   </g>
+   <path
+-     style="color:#3daee6;opacity:1;fill:#995d00;stroke-width:0.707106"
++     style="color:#3daee6;opacity:0;fill:#995d00;stroke-width:0.707106"
+      inkscape:connector-curvature="0"
+      d="m 41.00004,117 v 23.99997 h 48 V 117 Z"
+      class="ColorScheme-Highlight"
+      id="focus-center" />

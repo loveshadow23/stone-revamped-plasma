@@ -1,0 +1,233 @@
+{
+  "collection": "Stone anime and Hyprland collection; sequential filenames 00-69",
+  "rights": "Artwork belongs to its respective creators. The linked repositories are collection sources, not proof of permission to redistribute third-party artwork. Individual redistribution rights have not been verified; obtain permission before publishing these additions on KDE Store or elsewhere.",
+  "modifications": "None. Downloaded image bytes, native resolution and existing metadata are preserved; only local filenames differ.",
+  "images": [
+    {
+      "file": "26 - Oni - Ember Mask.png", "dimensions": [2732, 1536], "collection": "HyDE / Gruvbox Retro",
+      "source": "https://github.com/HyDE-Project/hyde-themes/blob/Gruvbox-Retro/Configs/.config/hyde/themes/Gruvbox%20Retro/wallpapers/finalizer.png",
+      "sha256": "23583eb15c086e3a3824e5b92c87fb6a7618ee424b4f97243d8d297a99641b45"
+    },
+    {
+      "file": "27 - Lo-fi - Desert Outpost.jpg", "dimensions": [2560, 1600], "collection": "HyDE / Gruvbox Retro",
+      "source": "https://github.com/HyDE-Project/hyde-themes/blob/Gruvbox-Retro/Configs/.config/hyde/themes/Gruvbox%20Retro/wallpapers/future_town.jpg",
+      "sha256": "84513b4959181ecba49320368b76bdda1daf89f87ed927b930c6b251077e0965"
+    },
+    {
+      "file": "28 - Pixel Art - Amber Moon.png", "dimensions": [1920, 1080], "collection": "HyDE / Gruvbox Retro",
+      "source": "https://github.com/HyDE-Project/hyde-themes/blob/Gruvbox-Retro/Configs/.config/hyde/themes/Gruvbox%20Retro/wallpapers/night_moon.png",
+      "sha256": "82b53e0beb4c5a266d2013699c8fb2f85f8a1d69153271f09b9110bf8e694a7e"
+    },
+    {
+      "file": "29 - Super Mario - After Hours.png", "dimensions": [3840, 2160], "collection": "HyDE / Decay Green",
+      "source": "https://github.com/HyDE-Project/hyde-themes/blob/Decay-Green/Configs/.config/hyde/themes/Decay%20Green/wallpapers/relaxed_mario.png",
+      "sha256": "d800ced68f8647cd4bfcacb366625f740fe98454abb7edd4a7269c85267474c9"
+    },
+    {
+      "file": "30 - Midnight Arcade.png", "dimensions": [5119, 3413], "collection": "HyDE / Decay Green",
+      "source": "https://github.com/HyDE-Project/hyde-themes/blob/Decay-Green/Configs/.config/hyde/themes/Decay%20Green/wallpapers/arcade_decay_red.png",
+      "sha256": "2829a6919c6739563b8a4fd575cba874374d166bdfbec8696b0859b21d56a4ad"
+    },
+    {
+      "file": "31 - LIMBO - Quiet Shadows.jpg", "dimensions": [4763, 2969], "collection": "HyDE / Graphite Mono",
+      "source": "https://github.com/HyDE-Project/hyde-themes/blob/Graphite-Mono/Configs/.config/hyde/themes/Graphite%20Mono/wallpapers/limbo.jpg",
+      "sha256": "476b2b1c7740df3ac006e570430c01f0358c5c8b865f904f06fed65810d811c8"
+    },
+    {
+      "file": "32 - Cyberpunk Edgerunners - Night City.png", "dimensions": [3840, 2160], "collection": "HyDE / Edge Runner",
+      "source": "https://github.com/HyDE-Project/hyde-themes/blob/Edge-Runner/Configs/.config/hyde/themes/Edge%20Runner/wallpapers/cyberpunk_dave.png",
+      "sha256": "307d62e9aa8b7cb9ce0f0e17c3f7812002026f055e75e6d5136fbc4f3794e64d"
+    },
+    {
+      "file": "33 - Neo Samurai - Rainy City.webp", "dimensions": [2400, 1600], "collection": "D3Ext / aesthetic-wallpapers",
+      "source": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/neosamurai.webp",
+      "sha256": "2d4a001faa91bff4afe5d8a0592699bab523edcae213b772b8864fb0de666661"
+    },
+    {
+      "file": "34 - Anime - Rainlit Crossing.png", "dimensions": [3840, 2160], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Anime-Girl-Rain.png",
+      "sha256": "df668e57c53ad17832d0fceb5710ff0ea4b6f61e2569184a0e59a101772adb19"
+    },
+    {
+      "file": "35 - Anime - Starlit Dusk.jpg", "dimensions": [1952, 1120], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Anime-Girl-Night-Sky.jpg",
+      "sha256": "0a9fe13cf751a7eff3e3407b3e452a86fb621191386adc3d827b766fe58f11e0"
+    },
+    {
+      "file": "36 - Hyprland - Rainlit Crosswalk.jpg", "dimensions": [2008, 1080], "collection": "D3Ext/aesthetic-wallpapers",
+      "source": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/japan_anime_city.jpg",
+      "sha256": "7842bc1ced5c4ef51b735cb4a7231767307ccc13db26810ab84ffff155729e3e"
+    },
+    {
+      "file": "37 - Anime - Midnight Ramen.png", "dimensions": [3840, 2160], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Anime-Japan-Street.png",
+      "sha256": "ddd3892a313ebc9812585955085ea0dd59ac0364af724005c93d49c59a1617a3"
+    },
+    {
+      "file": "38 - Anime - Midnight Headphones.png", "dimensions": [3904, 2240], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Anime-Girl1.png",
+      "sha256": "7d328775441df4910bd42c17ffaf2dff6728b66b5656574555a9d4a60baef5f1"
+    },
+    {
+      "file": "39 - Anime - Sunset Coding.png", "dimensions": [3904, 2240], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Anime-Girl2.png",
+      "sha256": "661aecc649c87cb585d32da46f953e4b987ea206bf7a0d8f81f9904a09034d15"
+    },
+    {
+      "file": "40 - Hyprland - Neon Hideaway.png", "dimensions": [3904, 2240], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Anime-Room.png",
+      "sha256": "74eb5b6afd07432d627b1fc8d6869e623de2e8b09af5a944f1df54d8a4ee0fdb"
+    },
+    {
+      "file": "41 - Anime - Rooftops in the Rain.png", "dimensions": [3083, 1734], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Manga-Girl-Rain.png",
+      "sha256": "8aff1e65d10dad918dfdc3fadc095d45730f151925d4650fc92c32cedaa5d08b"
+    },
+    {
+      "file": "42 - Lo-fi - After Hours Cafe.png", "dimensions": [3840, 2160], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Lofi-Cafe1.png",
+      "sha256": "48f889314e3e5bd53e142ec21af7a8873644e9bdaab5697de85309d3b8d6625c"
+    },
+    {
+      "file": "43 - Lo-fi - Amber Radio Room.jpeg", "dimensions": [5824, 3264], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Lofi%20-%20Chill%20Room2.jpeg",
+      "sha256": "d54cb67237917d967e6e7d73c4b2cf563553dd69b27d284523524dd453e48a36"
+    },
+    {
+      "file": "44 - Hyprland - Blue Hour Walk.png", "dimensions": [2184, 1224], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Lofi-Urban-Nightscape.png",
+      "sha256": "61f1eb1162d1a260d10dbc9ba1735c70c60a3ae318d498c755cce9dea6fc5357"
+    },
+    {
+      "file": "45 - Anime - Comet Trails.jpg", "dimensions": [3840, 2160], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Comets-of-that-night.jpg",
+      "sha256": "0c3ec92de80eb7ec51f4671602abfe3107275e986ef6e06cced4aa6e46eb213a"
+    },
+    {
+      "file": "46 - Lo-fi - Night Study.png", "dimensions": [3840, 2160], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Lofi%20-%20Study.png",
+      "sha256": "9d016d5a0b6b7e8bc41a1a40bb6dfff22579c4c5e876caff25bdbec133ecb5cd"
+    },
+    {
+      "file": "47 - Hyprland - Violet Avenue.jpg", "dimensions": [5785, 3857], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Purple-night-street-view.jpg",
+      "sha256": "08b259abb3b4ece76fc26e9407f03f959bec8e9daac60875569aab3d362bac0a"
+    },
+    {
+      "file": "48 - Hyprland - Rainy Night City.png", "dimensions": [3840, 2160], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/City-Rainy-Night.png",
+      "sha256": "b270ece02350873b3f83b23e91ea0c03a95cb6bb56c884a2df0ba12530d5f7c6"
+    },
+    {
+      "file": "49 - Samurai - Crimson Haze.jpg", "dimensions": [1920, 1080], "collection": "D3Ext/aesthetic-wallpapers",
+      "source": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/rad_samurai.jpg",
+      "sha256": "a5260b01900098e42f723f4c46dc4bcb073512a36729e2e377988857e6608e39"
+    },
+    {
+      "file": "50 - Cowboy Bebop - Sunset on Mars.jpg", "dimensions": [3840, 2160], "collection": "Wallhaven / Cowboy Bebop",
+      "source": "https://wallhaven.cc/w/ex6yl8",
+      "sha256": "7ab2eee4ac06ace9db422063f04078931f5dfff6c46765d0957b5547c126bd0c",
+      "artist_source": "https://www.artstation.com/artwork/58RW8O"
+    },
+    {
+      "file": "51 - Vinland Saga - Thorfinn.jpg", "dimensions": [8192, 4608], "collection": "Wallhaven / Vinland Saga",
+      "source": "https://wallhaven.cc/w/vq6dr3",
+      "sha256": "7342cc1711cb736e7334676db9deeb6f0ba333c2fe42dfcbb8efabca435954d1"
+    },
+    {
+      "file": "52 - One Piece - Sailing into Dawn.png", "dimensions": [7680, 4320], "collection": "Wallhaven / One Piece",
+      "source": "https://wallhaven.cc/w/72lej9",
+      "sha256": "70ee70893947983ae45a4743612572048db503695f4586acafce924866f62b0f",
+      "artist_source": "https://www.deviantart.com/ombobon/art/Keep-Sailing-One-Piece-580128477"
+    },
+    {
+      "file": "53 - Attack on Titan - Wings of Freedom.jpg", "dimensions": [3840, 2160], "collection": "Wallhaven / Attack on Titan",
+      "source": "https://wallhaven.cc/w/9d6llk",
+      "sha256": "c20140f22d397b8d30ec703cda664dc84bd238bf99a58c6380ccbf1868c52ab7"
+    },
+    {
+      "file": "54 - Demon Slayer - Thunder Breathing.jpg", "dimensions": [3840, 2160], "collection": "Wallhaven / Demon Slayer",
+      "source": "https://wallhaven.cc/w/13ozrw",
+      "sha256": "4b758fa8090d5b08e345c1ee872dd43f9466348eb70296e0793ed357a2920d43"
+    },
+    {
+      "file": "55 - Jujutsu Kaisen - Mahoraga.jpg", "dimensions": [3840, 2160], "collection": "Wallhaven / Jujutsu Kaisen",
+      "source": "https://wallhaven.cc/w/w5xdzx",
+      "sha256": "f72ac49dbe5a7ffebb4472deb80d1f1b7df969c29001a6909cd57eba63bb4639",
+      "artist_source": "https://x.com/nitrovu/status/2088147960794120313"
+    },
+    {
+      "file": "56 - Berserk - Field of Swords.jpg", "dimensions": [3840, 2160], "collection": "Wallhaven / Berserk",
+      "source": "https://wallhaven.cc/w/yxlpv7",
+      "sha256": "e92d81f88ce1f3b32743a10abbb2f7ac61ce3966ff1c15a94983dbcff52e1940"
+    },
+    {
+      "file": "57 - Bleach - Byakuya in Embers.jpg", "dimensions": [3840, 2158], "collection": "Wallhaven / Bleach",
+      "source": "https://wallhaven.cc/w/p98go3",
+      "sha256": "c3cd8861b9c0943d13bb888e766dd62e7f3462e6a33c22d73705d0be215b2fe8",
+      "artist_source": "https://bleach-anime.com/"
+    },
+    {
+      "file": "58 - Fullmetal Alchemist - Stone Halls.png", "dimensions": [3840, 2160], "collection": "Wallhaven / Fullmetal Alchemist",
+      "source": "https://wallhaven.cc/w/8gpym1",
+      "sha256": "037a8eacf3da7629a17f136dd4f4856d97cfe2f2f238ac173b4b5f782c221703",
+      "artist_source": "https://x.com/yangxiaoART/status/2130483114795467026"
+    },
+    {
+      "file": "59 - Akira - Neon Run.jpg", "dimensions": [3840, 2160], "collection": "Wallhaven / Akira",
+      "source": "https://wallhaven.cc/w/yq79el",
+      "sha256": "e1878f55b952fb89d27bc8c805f84a335508e575b2c71d73406362ffb06b495b",
+      "artist_source": "https://www.artstation.com/artwork/xz5yoY"
+    },
+    {
+      "file": "60 - Hyprland - Twilight Power Lines.png", "dimensions": [1920, 1080], "collection": "D3Ext/aesthetic-wallpapers",
+      "source": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/anime_skyline.png",
+      "sha256": "4ee161ed49f40cf4bcdeabd90adf2979d7b3e17abacbdbe449572a87f0575abd"
+    },
+    {
+      "file": "61 - Lo-fi - Violet Workstation.png", "dimensions": [2912, 1632], "collection": "JaKooLit/Wallpaper-Bank",
+      "source": "https://github.com/JaKooLit/Wallpaper-Bank/blob/main/wallpapers/Lofi-Computer.png",
+      "sha256": "c35296e8e2545ecd2c6d1799789f03a14ff7c59f6a4eb77c5dcd24c3b0b94ed4"
+    },
+    {
+      "file": "62 - Lo-fi - Cat at the Window.png", "dimensions": [5039, 2835], "collection": "D3Ext/aesthetic-wallpapers",
+      "source": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/lofi_cat.png",
+      "sha256": "e92af7c1fb0a7b8fd8a8b3db915510bc003d10c8a4b75109ca186e510287a79d"
+    },
+    {
+      "file": "63 - Hyprland - City Light Trails.png", "dimensions": [5579, 2956], "collection": "D3Ext/aesthetic-wallpapers",
+      "source": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/nord_dark_city.png",
+      "sha256": "cc58d4ec006f549bae4deb242d96a74f7e5fce1c1c6872915353246bd3d7957a"
+    },
+    {
+      "file": "64 - Pixel Art - Retro Citadel.png", "dimensions": [1920, 1080], "collection": "D3Ext/aesthetic-wallpapers",
+      "source": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/gruvbox_retrocity.png",
+      "sha256": "b07aff0455a146fcebd20543ef713b7d29461bcffd1b60f7fcce3a50d7feaaf5"
+    },
+    {
+      "file": "65 - Pixel Art - Violet Boulevard.png", "dimensions": [2560, 1440], "collection": "D3Ext/aesthetic-wallpapers",
+      "source": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/pixel_big_city.png",
+      "sha256": "641e65ab61fd5428bdc5f0d20a5e1f21919d25b8112f0a16c49076ecbf8d279c"
+    },
+    {
+      "file": "66 - Hyprland - Railway by the Lake.png", "dimensions": [3840, 2160], "collection": "D3Ext/aesthetic-wallpapers",
+      "source": "https://github.com/D3Ext/aesthetic-wallpapers/blob/main/images/train_and_lake.png",
+      "sha256": "4549f97d23c72a94395c842cf3bfa10e7d86c01e76dee7962842bb78d70c0913"
+    },
+    {
+      "file": "67 - Lo-fi - Retro Console Room.png", "dimensions": [1920, 1080], "collection": "HyDE-Project/hyde-themes",
+      "source": "https://github.com/HyDE-Project/hyde-themes/blob/Decay-Green/Configs/.config/hyde/themes/Decay%20Green/wallpapers/moments_before_desk.png",
+      "sha256": "13c27422b7d167529f2beca00a0b7cea08c74b2441cdaf9a0c5ebfba6c456245"
+    },
+    {
+      "file": "68 - Hyprland - Neon After Dark.png", "dimensions": [3840, 2160], "collection": "HyDE-Project/hyde-themes",
+      "source": "https://github.com/HyDE-Project/hyde-themes/blob/Decay-Green/Configs/.config/hyde/themes/Decay%20Green/wallpapers/night_city.png",
+      "sha256": "5c0ceac9fac877378645c89a7e24607c80160e7ec7b65e5247aca4f1fe58d197"
+    },
+    {
+      "file": "69 - Cyberpunk Edgerunners - Lucy after Midnight.jpg", "dimensions": [3440, 1440], "collection": "HyDE-Project/hyde-themes",
+      "source": "https://github.com/HyDE-Project/hyde-themes/blob/Tokyo-Night/Configs/.config/hyde/themes/Tokyo%20Night/wallpapers/edger_lucy_neon.jpg",
+      "sha256": "0dc265a93856832fe5478ab4dca568432bd76c7c73096342328eb6cbfc797c74"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "rkstrdee@gmail.com",
+                "Name": "Dharam Dhurandhar"
+            },
+            {
+                "Name": "loveshadow",
+                "Task": "Feature work"
+            }
+        ],
+        "Category": "Global Themes (Plasma 6)",
+        "EnabledByDefault": true,
+        "Name": "Stone Revamped",
+        "Description": "Stone with a bundled slideshow, centered tasks and desktop widgets",
+        "Id": "StoneRevamped",
+        "Version": "3.16",
+        "License": "GPL-2.0+",
+        "Website": "https://github.com/ddh4r4m/Stone"
+    },
+    "X-KPackage-Dependencies": [
+        "kns://colorschemes.knsrc/api.kde-look.org/1918402",
+        "kns://plasma-themes.knsrc/api.kde-look.org/1918405",
+        "kns://icons.knsrc/api.kde-look.org/1279924",
+        "kns://plasmoids.knsrc/api.kde-look.org/2299506"
+    ]
+}
