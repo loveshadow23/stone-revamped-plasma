@@ -23,8 +23,7 @@ for file in metadata.json contents/defaults contents/colors \
             contents/splash/Splash.qml \
             contents/splash/images/background.jpg \
             contents/splash/images/kde.svg \
-            contents/konsole/StoneImage.colorscheme \
-            contents/konsole/stone-wallpaper-dim.jpg; do
+            contents/konsole/StoneImage.colorscheme; do
     install -Dm644 "$file" "$stage/$id/$file"
 done
 

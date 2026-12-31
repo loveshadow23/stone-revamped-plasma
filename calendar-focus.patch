@@ -9,3 +9,86 @@
       d="m 41.00004,117 v 23.99997 h 48 V 117 Z"
       class="ColorScheme-Highlight"
       id="focus-center" />
+--- a/widgets/viewitem.svg
++++ b/widgets/viewitem.svg
+@@ -99 +99 @@
+-     style="color:#3daee6;opacity:0.25;fill:#ffffff;stroke-width:0.99999994"
++     style="color:#e8be7d;opacity:0.25;fill:#e8be7d;stroke-width:0.99999994"
+@@ -109 +109 @@
+-       style="color:#3daee6;opacity:0.25;fill:#ffffff"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d"
+@@ -120 +120 @@
+-       style="color:#3daee6;opacity:0.25;fill:#ffffff;stroke-width:3"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d;stroke-width:3"
+@@ -131 +131 @@
+-       style="color:#3daee6;opacity:0.25;fill:#ffffff"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d"
+@@ -142 +142 @@
+-       style="color:#3daee6;opacity:0.25;fill:#ffffff;stroke-width:0.66666573"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d;stroke-width:0.66666573"
+@@ -152 +152 @@
+-       style="color:#3daee6;opacity:0.25;fill:#ffffff"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d"
+@@ -230 +230 @@
+-       style="color:#3daee6;opacity:0.25;fill:#ffffff;stroke-width:3"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d;stroke-width:3"
+@@ -241 +241 @@
+-       style="color:#3daee6;opacity:0.25;fill:#ffffff"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d"
+@@ -252 +252 @@
+-       style="color:#3daee6;opacity:0.25;fill:#ffffff;stroke-width:3"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d;stroke-width:3"
+@@ -313 +313 @@
+-     style="color:#3daee6;opacity:0.15;fill:#ffffff;stroke-width:0.99999994"
++     style="color:#e8be7d;opacity:0.25;fill:#e8be7d;stroke-width:0.99999994"
+@@ -323 +323 @@
+-       style="color:#3daee6;opacity:0.15;fill:#ffffff"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d"
+@@ -334 +334 @@
+-       style="color:#3daee6;opacity:0.15;fill:#ffffff;stroke-width:3"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d;stroke-width:3"
+@@ -345 +345 @@
+-       style="color:#3daee6;opacity:0.15;fill:#ffffff"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d"
+@@ -356 +356 @@
+-       style="color:#3daee6;opacity:0.15;fill:#ffffff;stroke-width:0.66666573"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d;stroke-width:0.66666573"
+@@ -366 +366 @@
+-       style="color:#3daee6;opacity:0.15;fill:#ffffff"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d"
+@@ -377 +377 @@
+-       style="color:#3daee6;opacity:0.15;fill:#ffffff;stroke-width:3"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d;stroke-width:3"
+@@ -388 +388 @@
+-       style="color:#3daee6;opacity:0.15;fill:#ffffff"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d"
+@@ -399 +399 @@
+-       style="color:#3daee6;opacity:0.15;fill:#ffffff;stroke-width:3"
++       style="color:#e8be7d;opacity:0.25;fill:#e8be7d;stroke-width:3"
+@@ -406 +406 @@
+-     style="color:#3daee6;opacity:0.35;fill:#ffffff;stroke-width:0.99999994"
++     style="color:#e8be7d;opacity:0.35;fill:#e8be7d;stroke-width:0.99999994"
+@@ -416 +416 @@
+-       style="color:#3daee6;opacity:0.35;fill:#ffffff"
++       style="color:#e8be7d;opacity:0.35;fill:#e8be7d"
+@@ -427 +427 @@
+-       style="color:#3daee6;opacity:0.35;fill:#ffffff;stroke-width:3"
++       style="color:#e8be7d;opacity:0.35;fill:#e8be7d;stroke-width:3"
+@@ -438 +438 @@
+-       style="color:#3daee6;opacity:0.35;fill:#ffffff"
++       style="color:#e8be7d;opacity:0.35;fill:#e8be7d"
+@@ -449 +449 @@
+-       style="color:#3daee6;opacity:0.35;fill:#ffffff;stroke-width:0.66666573"
++       style="color:#e8be7d;opacity:0.35;fill:#e8be7d;stroke-width:0.66666573"
+@@ -459 +459 @@
+-       style="color:#3daee6;opacity:0.35;fill:#ffffff"
++       style="color:#e8be7d;opacity:0.35;fill:#e8be7d"
+@@ -470 +470 @@
+-       style="color:#3daee6;opacity:0.35;fill:#ffffff;stroke-width:3"
++       style="color:#e8be7d;opacity:0.35;fill:#e8be7d;stroke-width:3"
+@@ -481 +481 @@
+-       style="color:#3daee6;opacity:0.35;fill:#ffffff"
++       style="color:#e8be7d;opacity:0.35;fill:#e8be7d"
+@@ -492 +492 @@
+-       style="color:#3daee6;opacity:0.35;fill:#ffffff;stroke-width:3"
++       style="color:#e8be7d;opacity:0.35;fill:#e8be7d;stroke-width:3"

@@ -56,7 +56,8 @@ writeSettings("darklyrc", {
     Style: {
         DolphinSidebarOpacity: 60, DolphinViewOpacity: 100, DolphinAltRowOpacity: 100,
         MenuOpacity: 90, MenuBarOpacity: 90, ToolBarOpacity: 100, TabBarOpacity: 100,
-        TransparentDolphinView: false, OpaqueInactiveWindows: false
+        TransparentDolphinView: false, OpaqueInactiveWindows: false,
+        NewDolphinSelectionStyle: true
     }
 });
 writeSettings("kwinrc", {
@@ -73,7 +74,7 @@ writeSettings("kwinrc", {
 // plain settings files; the picture itself stays inside this package.
 var konsoleScheme = theme + "/konsole/StoneImage.colorscheme";
 if (fileExists(konsoleScheme)) {
-    var scheme = {General: {Wallpaper: theme + "/konsole/stone-wallpaper-dim.jpg"}};
+    var scheme = {General: {Wallpaper: theme + "/slideshow/19 - Wuthering Waves - Scarlet Parasol.png"}};
     ["Blur", "Description", "Opacity", "WallpaperFlipType", "WallpaperOpacity",
      "WallpaperScalingType"].forEach(function (key) {
         scheme.General[key] = new ConfigFile(konsoleScheme, "General").readEntry(key);
@@ -149,7 +150,7 @@ if (knownWidgetTypes.indexOf("org.kde.plasma.weather") !== -1) {
         provider: "bbcukmet", placeInfo: "Dublin|2964574", placeDisplayName: "Dublin"
     });
 }
-card("org.kde.plasma.systemmonitor.memory", 0.79375, 0.422222, 0.09375, 0.155556);
+card("org.kde.plasma.systemmonitor.memory", 0.79375, 0.422222, 0.09375, 0.166667);
 card("org.kde.plasma.systemmonitor.cpu", 0.89375, 0.422222, 0.09375, 0.166667);
 if (knownWidgetTypes.indexOf("org.kde.plasma.mediacontroller") !== -1) {
     card("org.kde.plasma.mediacontroller", 0.79375, 0.588889, 0.19375, 0.088889);
@@ -160,7 +161,7 @@ if (knownWidgetTypes.indexOf("luisbocanegra.audio.visualizer") !== -1) {
     configure(place("luisbocanegra.audio.visualizer", 0.80, 0.677778, 0.18125, 0.088889), "General", {
         framerate: 60, visualizerStyle: 0, barWidth: 2, barGap: 2,
         blockHeight: 3, blockSpacing: 3, orientation: 0,
-        roundedBars: true, centeredBars: false, desktopWidgetBg: 0, hideWhenIdle: true,
+        roundedBars: true, centeredBars: false, desktopWidgetBg: 4, hideWhenIdle: true,
         hideToolTip: true, disableLeftClick: true,
         inputMethod: "pulse", inputSource: "auto", outputChannels: "stereo", reverse: true,
         lowerCutoffFreq: 30, higherCutoffFreq: 1000, noiseReduction: 70,
@@ -169,7 +170,10 @@ if (knownWidgetTypes.indexOf("luisbocanegra.audio.visualizer") !== -1) {
         barColors: JSON.stringify({
             sourceType: 2, custom: "#e8be7d", alpha: 0.95,
             list: ["#b88950", "#e8be7d", "#f6e3bf", "#e8be7d", "#b88950"],
-            smoothGradient: true, colorsOrientation: 0
+            smoothGradient: true, colorsOrientation: 0, enabled: false,
+            lightness: 0.5, saturation: 0.5, systemColor: "highlightColor", systemColorSet: "Window",
+            reverseList: false, followColor: 0, saturationEnabled: false, lightnessEnabled: false,
+            image: {source: "", fillMode: 2}, hueStart: 0, hueEnd: 360
         }),
         pauseOnFullScreenWindow: true, _stopCava: false
     });

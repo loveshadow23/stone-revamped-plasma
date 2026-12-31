@@ -119,8 +119,10 @@ change them in Digital Clock Settings > Holidays.
 `calendar-focus.patch` fixes the original Stone Plasma style's opaque
 `widgets/button.svg` focus center, which covers the selected calendar number.
 It makes only that center transparent, keeping the focus border and the
-calendar's selection highlight. This is a separate Plasma style asset, not a
-Look-and-Feel default: the Global Theme archive alone cannot replace it.
+calendar's selection highlight. It also changes the selected item in
+`widgets/viewitem.svg` from translucent white to Stone gold at 25% opacity,
+matching the warm Dolphin sidebar selection. These are separate Plasma style
+assets, not Look-and-Feel defaults: the Global Theme archive alone cannot replace them.
 The local Stone Plasma style has been patched; for other machines, apply the
 patch to the Stone Plasma style source and publish/install that updated style.
 For an existing local Stone style, from this repository run:
