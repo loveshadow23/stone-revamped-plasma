@@ -8,28 +8,34 @@ right-side widget column and a bundled 70-image slideshow. See the
 
 ## Build the package
 
-`install.sh` does only one thing: it builds the KDE package archive. It does
-not install files, change the running desktop or apply a layout.
+`install.sh` builds the Global Theme and companion Plasma Style archives
+from this repository. It does not install files, change the running desktop
+or apply a layout.
 
 ```bash
 ./install.sh
 ```
 
-This creates `../Stone-3.16.tar.gz` using the version in `metadata.json`.
-Install or upgrade that archive with KPackage:
+This creates `../Stone-3.17.tar.gz` (Global Theme) and
+`../Stone-Plasma-3.17.tar.gz` (Plasma Style). Both versions must match.
+For installation from local files, install the style first:
 
 ```bash
-kpackagetool6 -t Plasma/LookAndFeel -i ../Stone-3.16.tar.gz  # new install
-kpackagetool6 -t Plasma/LookAndFeel -u ../Stone-3.16.tar.gz  # upgrade
+kpackagetool6 -t Plasma/Theme -i ../Stone-Plasma-3.17.tar.gz
+kpackagetool6 -t Plasma/LookAndFeel -i ../Stone-3.17.tar.gz
 ```
 
-The package declares the Stone color scheme, Stone Plasma style, Tela icons
-and Plasma Audio Visualizer (KDE Store 2299506) as KDE Store dependencies.
-Both **Get New** and `kpackagetool6 -i` download them. The broken external
-wallpaper dependency is not used; all slideshow images are bundled.
+Use `-u` instead of `-i` to upgrade an already installed package. These
+commands install packages, but do not apply or reset the desktop layout.
 
-Upload the generated archive as **Global Themes (Plasma 6)** on KDE Store.
-Do not upload the GitHub source archive as the Store package.
+The Global Theme declares the Stone color scheme, Stone Revamped Plasma
+Style (KDE Store 2385962), Tela icons, Plasma Audio Visualizer (KDE Store
+2299506), and Stone Cursor Nordic Orange (2385961) as KDE Store
+dependencies, so Get New downloads them together with the theme. The broken
+external wallpaper dependency is not used; all slideshow images are bundled.
+
+Publish `Stone-3.17.tar.gz` in **Global Themes (Plasma 6)**. Do not upload
+the GitHub source archive as the Store package.
 
 ## Apply
 
@@ -41,7 +47,10 @@ Do not upload the GitHub source archive as the Store package.
 2. **Audio visualizer runtime**: `paru -S plasma6-applets-kurve` (or `cava`
    plus the widget's C++ plugin — avoids the insecure WebSocket fallback, see
    [Audio visualizer](#animated-audio-spectrum)).
-3. **Stone Cursor Nordic Orange cursors**: see [Cursor theme](#cursor-theme).
+
+The cursor and companion Plasma Style are content dependencies, not system
+packages. Once the Plasma Style's Store ID is connected as described above,
+Get New installs both automatically; users do not apply patches or copy SVGs.
 
 In **System Settings > Colors & Themes > Global Theme**, select **Stone
 Revamped**. Choose **Appearance settings** and **Desktop and window layout**
@@ -66,9 +75,11 @@ out and back in. This is only needed on first layout creation.
 
 The layout script creates the **StoneImage** color scheme and profile in
 `~/.local/share/konsole/` and makes the profile the default for new windows.
-Existing profiles are not changed. The background picture stays in
-`contents/konsole/`; edit `StoneImage.colorscheme` there to change the colors
-or the picture's opacity, then reapply the layout.
+Other profiles are not changed; applying the layout updates the theme-owned
+StoneImage files. The original background picture stays in
+`contents/slideshow/19 - Wuthering Waves - Scarlet Parasol.png`, at 20%
+wallpaper opacity without pre-darkening. No manual file copying is needed.
+Edit `contents/konsole/StoneImage.colorscheme` to change colors or opacity.
 
 ## Wallpaper slideshow
 
@@ -116,24 +127,18 @@ applied. Astronomical Events requires KDE Plasma Add-ons; Holidays comes with
 Plasma Workspace. Holiday regions follow the plugin's existing/default region;
 change them in Digital Clock Settings > Holidays.
 
-`calendar-focus.patch` fixes the original Stone Plasma style's opaque
-`widgets/button.svg` focus center, which covers the selected calendar number.
-It makes only that center transparent, keeping the focus border and the
-calendar's selection highlight. It also changes the selected item in
-`widgets/viewitem.svg` from translucent white to Stone gold at 25% opacity,
-matching the warm Dolphin sidebar selection. These are separate Plasma style
-assets, not Look-and-Feel defaults: the Global Theme archive alone cannot replace them.
-The local Stone Plasma style has been patched; for other machines, apply the
-patch to the Stone Plasma style source and publish/install that updated style.
-For an existing local Stone style, from this repository run:
+The complete companion style lives in `plasma-style/StoneRevamped/`, in
+this repository, and is shipped as `Stone-Plasma-3.17.tar.gz`. It already
+includes the calendar focus fix and gold selection/hover SVGs; users do not
+apply `calendar-focus.patch`. That patch is retained only as a record of the
+changes to the original Stone SVGs.
 
-```bash
-patch -d "${XDG_DATA_HOME:-$HOME/.local/share}/plasma/desktoptheme/Stone" -p1 < calendar-focus.patch
-```
-
-Do not reapply the patch if it is already installed. Reload the Plasma style
-after patching to refresh cached SVGs. Reinstalling the old upstream Plasma
-style can restore the bug.
+The Global Theme selects the companion style by ID `StoneRevamped`, not the
+old `Stone` style. Both packages use that ID in their separate KPackage
+namespaces. The style preserves the original author's LGPL license declaration
+and credits Dharam Dhurandhar and loveshadow. The selection and hover fills
+are gold at 25% opacity (35% while selected and hovered). Kickoff's standard
+keyboard selection/focus behavior is intentionally unchanged.
 
 The weather station defaults to Dublin, as in the reference. Right-click it
 and choose **Configure Weather Report** to change it. Memory and total CPU
@@ -230,18 +235,20 @@ orange accents. The Global Theme selects the cursor by name only; the files
 are a separate package, `Stone-Cursor-Nordic-Orange.tar.gz`, kept outside this
 folder with its source and license.
 
-Install it in **System Settings > Colors & Themes > Cursors > Install from
-File**, then apply Stone Revamped. If it is missing, Plasma keeps a fallback
-cursor. For automatic installation, publish the cursor archive on KDE Store
-and add its real `kns://xcursor.knsrc/api.kde-look.org/ID` entry to
-`X-KPackage-Dependencies`; do not add an unverified ID.
+The published cursor is Store item 2385961, declared through
+`kns://xcursor.knsrc/api.kde-look.org/2385961` in the Global Theme's
+`X-KPackage-Dependencies`. Get New can install it as a dependency. For local
+archive installations, use **Cursors > Install from File** first if it is not
+already installed. The selected cursor folder ID is `Stone-Cursor-Nordic-Orange`.
 
 ## Publish a release
 
-Keep the package ID `StoneRevamped` for updates. Increase the
-version in `metadata.json`, run `./install.sh`, then upload the resulting
-archive. Test **Get New** in a clean profile after publishing. Updating
-GitHub alone does not update the Store listing.
+Keep the package ID `StoneRevamped` for updates. Increase the version in
+`metadata.json` and both style metadata files under `plasma-style/StoneRevamped/`,
+then run `./install.sh`. Publish the style archive first; add its real Store
+dependency to the Global Theme before publishing the Global Theme archive.
+Test **Get New** in a clean profile after publishing. Updating GitHub alone
+does not update the Store listing.
 
 The package includes the non-hidden JPEG, PNG and WebP files directly in
 `contents/slideshow/`, including any you add there. Rebuild the archive

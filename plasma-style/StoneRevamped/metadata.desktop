@@ -1,0 +1,26 @@
+[AdaptiveTransparency]
+enabled=true
+
+[ContrastEffect]
+contrast=0.2
+enabled=false
+intensity=0.4
+saturation=1.7
+
+[Desktop Entry]
+Name=Stone Revamped
+X-KDE-PluginInfo-Author=Dharam Dhurandhar, loveshadow
+X-KDE-PluginInfo-Category=
+X-KDE-PluginInfo-Depends=
+X-KDE-PluginInfo-Email=rkstrdee@gmail.com
+X-KDE-PluginInfo-EnabledByDefault=true
+X-KDE-PluginInfo-License=LGPL
+X-KDE-PluginInfo-Name=StoneRevamped
+X-KDE-PluginInfo-Version=3.17
+X-KDE-PluginInfo-Website=https://github.com/loveshadow23/stone-revamped-plasma
+
+[Wallpaper]
+defaultFileSuffix=.png
+defaultHeight=1080
+defaultWallpaperTheme=Stone
+defaultWidth=1920

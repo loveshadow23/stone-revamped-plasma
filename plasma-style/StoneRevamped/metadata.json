@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/Theme",
+    "KPlugin": {
+        "Id": "StoneRevamped",
+        "Name": "Stone Revamped",
+        "Description": "Stone Plasma style with calendar focus fixes and translucent gold menu highlights",
+        "Version": "3.17",
+        "Authors": [
+            {"Name": "Dharam Dhurandhar", "Email": "rkstrdee@gmail.com"},
+            {"Name": "loveshadow", "Task": "Adaptation and feature work"}
+        ],
+        "License": "LGPL",
+        "Website": "https://github.com/loveshadow23/stone-revamped-plasma"
+    },
+    "X-Plasma-API": "5.0"
+}

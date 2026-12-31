@@ -16,13 +16,14 @@
         "Name": "Stone Revamped",
         "Description": "Stone with a bundled slideshow, centered tasks and desktop widgets",
         "Id": "StoneRevamped",
-        "Version": "3.16",
+        "Version": "3.17",
         "License": "GPL-2.0+",
-        "Website": "https://github.com/ddh4r4m/Stone"
+        "Website": "https://github.com/loveshadow23/stone-revamped-plasma"
     },
     "X-KPackage-Dependencies": [
         "kns://colorschemes.knsrc/api.kde-look.org/1918402",
-        "kns://plasma-themes.knsrc/api.kde-look.org/1918405",
+        "kns://plasma-themes.knsrc/api.kde-look.org/2385962",
+        "kns://xcursor.knsrc/api.kde-look.org/2385961",
         "kns://icons.knsrc/api.kde-look.org/1279924",
         "kns://plasmoids.knsrc/api.kde-look.org/2299506"
     ]

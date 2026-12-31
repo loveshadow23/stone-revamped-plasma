@@ -11,7 +11,7 @@ Theme=Tela
 cursorTheme=Stone-Cursor-Nordic-Orange
 
 [plasmarc][Theme]
-name=Stone
+name=StoneRevamped
 
 [kwinrc][org.kde.kdecoration2]
 BorderSize=None
