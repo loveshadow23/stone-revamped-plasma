@@ -1,0 +1,53 @@
+kpackagetool6 -t Plasma/LookAndFeel -i ~/Desktop/Devin/Stone-3.6-test.tar.gz
+
+~/.local/share/plasma/look-and-feel
+~/.local/share/wallpapers/
+
+
+
+----cand ma loghez nu apare frumos background de tema si nici stilul temei (NU MERGE CU NICIO TEMA, poza o poti pune dar manual dupa, ideea e ca local el se uita in ~/.local/share/ iar login screen e pre user deci /usr/share/. e mai bine sa ramana asa)
+
+
+----ieri mi s-a zis ca nu se poate face cursor in tema, chiar asa e, doar se paote referentia?  (da, tre sa instalezi ori local ori cu kde store (adica sa fi uploadat pachetu intai))
+
+
+----sa fie mai apropiate widgets si sa dam opacitatea la ferestre mai mica
+
+----de pus la toate extensiile cunoscute json yml cate o iconita nu blank cum e acu (da poza)
+
+
+----cand dau meta + L, vreau ca atunci cand aplic tema din gui de pe kde store sau  cu kpackagetool6 -t Plasma/LookAndFeel -i ~/Desktop/Devin/Stone-3.6-test.tar.gz sa se puna background 00 - Stone - Original automat se poate? doar raspunde si dupa mai vedem
+
+
+----nu e la fel culoarea la background windows de ex si nici acea transparenta la side bar nu e in explorer standard (facut mai spre gustu meu)
+
+----de vazut de ce face flicker la full screen windows (numai la fullscreen) /home/andreic/Videos/Screencasts/ da ex de aici (nush ce a facut dar nu mai e acu)
+
+
+----text size la 11 la data/Ora si sa pui astronomical events holidays (daca se poate din theme), also daca dai click pe orice data nu se mai vede bine numaru din spate (da poza)
+
+--(asta nu e asa musai, arata oik si ce am)fonturile par diferite de asemenea? (Da, sunt diferite, standard e Noto Sans si ai zice ca ar fi Cantarell)
+
+
+----pot sa pun si ceva kustom la ~/.local/share/konsole de ex sa faca match la culoare si eventual sa pui o imagine in spatele C-ului din stanga la start de terminal ?
+ceva in genul ma uitam arata super doar ca sa fie pe matchul a ceea ce am eu la tema (dai poza reddit)
+
+
+----music visualizer cu player
+
+---(n-a mers din prima lasa asa ca nu e bai, e fallback font de linux) fontu de la anumite site-uri de ce se vede asa? nu au treaba browserele. raspunde intai si vedem dupa ce facem.
+
+----poti scoate butonu de activity din stanga jos
+
+(se poate da e prea complicat)o intrebare, as vrea sa faci update la wallpapers sa fie si mai multe eventual matched la feelu temei, sau daca se poate sa preia din imagine culorile cele mai principale si sa schimbe culorile windowsurilor etc? se poate asta? raspunde-mi intai si dupa vedem.
+
+----scapam de 09, 11, 12, 16, si sa mai adauge mai multe stilul de hyprland din rice-uri populare
+
+
+
+-----sa faci un double check dpdv security in special, sa scoti tot ce nu e nevoie foldere fisiere ce au fost doar pt ajutor la momentul cererii si ce se poate integra direct in fisierele temei, sa le pui in folderul principal. cursoru daca merge doar referentiat daca il ai deja descarcat din store, nu ca integrare din tema directa cu fisiere, sa-l puna separat din folderu de tema cel de cursor
+
+
+sa egalizezi memory si cpu usage widgets, sa faci preview cu poza initiala, sa fie transparent with shadow la audio spectrum
+
+sa uploadezi in kde store, cum facem?
